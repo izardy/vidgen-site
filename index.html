@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vidgen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain and honest, a small maker's notice
+   IDEA: a film strip of story frames, like the app icon
+   PICTURE: the strip itself, three frames, across the top band
+   COLOUR and TYPE: deep teal ground, warm yellow frame, ink on white; Manrope
+   LAYOUT: band with name and strip, then one calm column: about, terms, privacy */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a1d);--ink:light-dark(#11181b,#e9eef0);--muted:light-dark(#4b5a60,#a8b6bb);--teal:#16606e;--teal2:#21808b;--sun:#ffc457;--line:light-dark(#dfe6e8,#25363b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.top{background:linear-gradient(#16606e,#21808b);color:#f8f6ee}
+.top .in{max-width:1000px;margin:0 auto;display:grid;gap:28px}
+h1{font-size:clamp(38px,6vw,52px);line-height:1.05;margin:0;font-weight:700}
+.lede{margin:0;max-width:60ch;font-size:18px}
+.strip{background:#191a22;border-radius:6px;padding:18px 14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative}
+.strip::before,.strip::after{content:"";position:absolute;left:10px;right:10px;height:12px;background:repeating-linear-gradient(90deg,#efe9dc 0 26px,transparent 26px 46px)}
+.strip::before{top:5px}.strip::after{bottom:5px}
+.fr{aspect-ratio:4/3;border-radius:8px;background:#58aab4;display:grid;place-items:center}
+.fr.mid{background:var(--sun)}
+.fr svg{width:46%;height:auto}
+nav.scroll{display:flex;gap:18px;flex-wrap:wrap;margin-top:4px}
+nav a{color:#f8f6ee;font-weight:700}
+main{max-width:760px;margin:0 auto}
+h2{font-size:32px;line-height:1.1;margin:8px 0 12px}
+h3{font-size:19px;margin:26px 0 6px}
+section{border-top:1px solid var(--line);padding-top:28px;margin-top:28px}
+section:first-child{border:0;margin:0;padding:0}
+p,li{max-width:70ch}
+.meta{color:var(--muted);font-size:15px}
+a{color:var(--teal2)}
+footer{color:var(--muted);font-size:15px;max-width:760px;margin:0 auto}
+footer a{margin-right:16px}
+</style>
+</head>
+<body>
+<header class="band top">
+  <div class="in">
+    <div>
+      <h1>vidgen</h1>
+      <p class="lede">A personal desktop app that turns stories into animated videos and posts them to the creator's own TikTok, YouTube and Facebook accounts.</p>
+      <nav class="scroll" aria-label="Sections"><a href="#about">About</a><a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a></nav>
+    </div>
+    <div class="strip" aria-hidden="true">
+      <div class="fr"><svg viewBox="0 0 40 40"><circle cx="20" cy="18" r="11" fill="#f7f1df"/><circle cx="25" cy="15" r="10" fill="#58aab4"/></svg></div>
+      <div class="fr mid"><svg viewBox="0 0 40 40"><circle cx="20" cy="9" r="6" fill="#2a2a36"/><rect x="13" y="16" width="14" height="22" rx="6" fill="#2a2a36"/></svg></div>
+      <div class="fr"><svg viewBox="0 0 40 40"><path d="M6 34 20 10 34 34Z" fill="#2c5a46"/></svg></div>
+    </div>
+  </div>
+</header>
+
+<main class="band">
+  <section id="about">
+    <h2>About vidgen</h2>
+    <p>vidgen is a desktop app that runs on its creator's own computer. It takes a story, plans the scenes, voices the narration, animates the characters and renders a finished video. When the video is ready, it can post it to the creator's own TikTok account through TikTok's Login Kit and Content Posting API, or send it to their TikTok drafts to finish in the TikTok app.</p>
+    <p>vidgen is a personal tool. It is not sold, and there are no sign-ups or other users. Every video it posts is original content made by its creator.</p>
+    <h3>How posting to TikTok works</h3>
+    <ul>
+      <li>The creator signs in with TikTok on vidgen's Accounts page.</li>
+      <li>The Publish page shows which TikTok account the video goes to, the privacy options TikTok allows for that account (with no default), and the comment, Duet and Stitch settings, all off until chosen.</li>
+      <li>It asks whether the video promotes a brand, shows TikTok's Music Usage Confirmation, and only then uploads the video.</li>
+      <li>It then shows the post's status, and notes that TikTok can take a few minutes to process it.</li>
+    </ul>
+  </section>
+
+  <section id="terms">
+    <h2>Terms of Service</h2>
+    <p class="meta">Last updated 23 December 2026</p>
+    <h3>Who may use it</h3>
+    <p>vidgen is used only by its creator, on their own computer, to publish their own videos. It is not offered to anyone else.</p>
+    <h3>Content</h3>
+    <p>Videos posted with vidgen must be original or properly licensed, credit their sources, and follow the rules of each platform they are posted to, including TikTok's Terms of Service and Community Guidelines. Videos made with AI tools are labelled as AI-generated where the platform asks for it.</p>
+    <h3>Platforms</h3>
+    <p>Posting uses each platform's official API. vidgen does not add watermarks or promotional material to videos, and does not post without the creator choosing to publish.</p>
+    <h3>No warranty</h3>
+    <p>vidgen is provided as it is, for personal use, without any warranty.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="meta">Last updated 23 December 2026</p>
+    <h3>What vidgen keeps</h3>
+    <ul>
+      <li>The sign-in tokens TikTok, YouTube and Facebook issue, and the account's display name, so it can post and show which account a video goes to.</li>
+      <li>The creator's own projects: stories, scripts, voice-overs and videos.</li>
+    </ul>
+    <h3>Where it is kept</h3>
+    <p>These are kept on the creator's own computer. Finished projects may also be backed up to the creator's own private cloud storage. vidgen has no server and no database of users, and collects no data about anyone else.</p>
+    <h3>What is sent, and to whom</h3>
+    <p>A video and its caption are sent to TikTok only when the creator chooses to publish it, and only to the account they signed in with. The same applies to YouTube and Facebook. Stories and scripts are sent to the AI services the creator chooses, to help write and make the videos, and script text is sent to a text-to-speech service to record the narration. Nothing is sold or shared with anyone else.</p>
+    <h3>Removing data</h3>
+    <p>Signing out of an account on vidgen's Accounts page deletes its tokens. Access can also be removed at any time from the TikTok app's settings, under Security and permissions, Apps and services permissions.</p>
+    <h3 id="facebook-data">Removing Facebook access and data</h3>
+    <ol>
+      <li>On vidgen's Accounts page, remove the Facebook Page. This deletes the sign-in token vidgen saved for it.</li>
+      <li>On Facebook, open Settings, find Business integrations (or Apps and websites), choose vidgen and remove it. This ends its access.</li>
+      <li>To delete a video or post that vidgen published, delete it on the Facebook Page itself.</li>
+    </ol>
+    <p>To ask for any other data to be deleted, use the contact below.</p>
+    <h3>Contact</h3>
+    <p>Questions about vidgen can be sent to its creator on TikTok at @eijai1979.</p>
+  </section>
+</main>
+
+<footer class="band">
+  <a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a>
+  <p>vidgen, a personal video tool. Not affiliated with TikTok, YouTube or Facebook.</p>
+</footer>
+</body>
+</html>

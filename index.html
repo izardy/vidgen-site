@@ -3,32 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>vidgen</title>
+<title>VIDGEN</title>
+<link rel="icon" href="icon-64.png" sizes="64x64">
+<link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: plain and honest, a small maker's notice
-   IDEA: a film strip of story frames, like the app icon
-   PICTURE: the strip itself, three frames, across the top band
-   COLOUR and TYPE: deep teal ground, warm yellow frame, ink on white; Manrope
-   LAYOUT: band with name and strip, then one calm column: about, terms, privacy */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a1d);--ink:light-dark(#11181b,#e9eef0);--muted:light-dark(#4b5a60,#a8b6bb);--teal:#16606e;--teal2:#21808b;--sun:#ffc457;--line:light-dark(#dfe6e8,#25363b)}
+/* The logo on its dark ground, then one calm column: about, terms, privacy */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a1d);--ink:light-dark(#11181b,#e9eef0);--muted:light-dark(#4b5a60,#a8b6bb);--link:light-dark(#b3261e,#ff8a80);--line:light-dark(#dfe6e8,#25363b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
-.top{background:linear-gradient(#16606e,#21808b);color:#f8f6ee}
+.top{background:#11151c;color:#eef2f8;border-bottom:4px solid #e0443a}
 .top .in{max-width:1000px;margin:0 auto;display:grid;gap:28px}
-h1{font-size:clamp(38px,6vw,52px);line-height:1.05;margin:0;font-weight:700}
+h1{margin:0 0 22px;line-height:0}
+h1 img{width:min(420px,100%);height:auto}
 .lede{margin:0;max-width:60ch;font-size:18px}
-.strip{background:#191a22;border-radius:6px;padding:18px 14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative}
-.strip::before,.strip::after{content:"";position:absolute;left:10px;right:10px;height:12px;background:repeating-linear-gradient(90deg,#efe9dc 0 26px,transparent 26px 46px)}
-.strip::before{top:5px}.strip::after{bottom:5px}
-.fr{aspect-ratio:4/3;border-radius:8px;background:#58aab4;display:grid;place-items:center}
-.fr.mid{background:var(--sun)}
-.fr svg{width:46%;height:auto}
-nav.scroll{display:flex;gap:18px;flex-wrap:wrap;margin-top:4px}
-nav a{color:#f8f6ee;font-weight:700}
+nav.scroll{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}
+nav a{color:#eef2f8;font-weight:700}
 main{max-width:760px;margin:0 auto}
 h2{font-size:32px;line-height:1.1;margin:8px 0 12px}
 h3{font-size:19px;margin:26px 0 6px}
@@ -36,7 +29,7 @@ section{border-top:1px solid var(--line);padding-top:28px;margin-top:28px}
 section:first-child{border:0;margin:0;padding:0}
 p,li{max-width:70ch}
 .meta{color:var(--muted);font-size:15px}
-a{color:var(--teal2)}
+a{color:var(--link)}
 footer{color:var(--muted);font-size:15px;max-width:760px;margin:0 auto}
 footer a{margin-right:16px}
 </style>
@@ -45,22 +38,17 @@ footer a{margin-right:16px}
 <header class="band top">
   <div class="in">
     <div>
-      <h1>vidgen</h1>
-      <p class="lede">For personal use only. vidgen gives one social media owner a single place to edit and approve the posts for their own YouTube, TikTok and Facebook accounts.</p>
+      <h1><img src="logo.svg" alt="VIDGEN" width="185" height="48"></h1>
+      <p class="lede">For personal use only. VIDGEN gives one social media owner a single place to edit and approve the posts for their own YouTube, TikTok and Facebook accounts.</p>
       <nav class="scroll" aria-label="Sections"><a href="#about">About</a><a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a></nav>
-    </div>
-    <div class="strip" aria-hidden="true">
-      <div class="fr"><svg viewBox="0 0 40 40"><circle cx="20" cy="18" r="11" fill="#f7f1df"/><circle cx="25" cy="15" r="10" fill="#58aab4"/></svg></div>
-      <div class="fr mid"><svg viewBox="0 0 40 40"><circle cx="20" cy="9" r="6" fill="#2a2a36"/><rect x="13" y="16" width="14" height="22" rx="6" fill="#2a2a36"/></svg></div>
-      <div class="fr"><svg viewBox="0 0 40 40"><path d="M6 34 20 10 34 34Z" fill="#2c5a46"/></svg></div>
     </div>
   </div>
 </header>
 
 <main class="band">
   <section id="about">
-    <h2>About vidgen</h2>
-    <p><strong>vidgen is a personal app with one user: the owner of the social media accounts it posts to.</strong> It brings their work into one place, where they prepare, edit and approve their own videos and posts before anything is published.</p>
+    <h2>About VIDGEN</h2>
+    <p><strong>VIDGEN is a personal app with one user: the owner of the social media accounts it posts to.</strong> It brings their work into one place, where they prepare, edit and approve their own videos and posts before anything is published.</p>
     <p>It runs on the owner's own computer. It is not sold or offered to others, it has no sign-ups, and it does not manage anyone else's accounts. The owner also created the app, and is called the creator on this page.</p>
     <p>AI does much of the drafting and video-making. The creator chooses the material, reviews each step, asks for changes, and decides what is published.</p>
     <h3>What it makes</h3>
@@ -71,7 +59,7 @@ footer a{margin-right:16px}
       <li><strong>What goes with them.</strong> Titles, descriptions, thumbnails, short cuts and suggested posts, mostly drafted by AI.</li>
     </ul>
     <h3>Where the stories come from</h3>
-    <p>Some are the creator's own. Others are based on material from elsewhere, such as news or a story told by someone else. vidgen can take the words from an online video, using its captions or by transcribing its sound. Crediting sources and getting permission where it is needed is the creator's responsibility, and vidgen has a place to record the credit.</p>
+    <p>Some are the creator's own. Others are based on material from elsewhere, such as news or a story told by someone else. VIDGEN can take the words from an online video, using its captions or by transcribing its sound. Crediting sources and getting permission where it is needed is the creator's responsibility, and VIDGEN has a place to record the credit.</p>
     <p>AI can make mistakes. The creator reviews the videos before they are published, but errors are still possible. Corrections are welcome through the contact below.</p>
     <h3>How it publishes</h3>
     <ul>
@@ -81,35 +69,35 @@ footer a{margin-right:16px}
     </ul>
     <p>Nothing is published until the creator chooses to publish it, in the app or through a private Telegram bot that only answers the creator's chat.</p>
     <h3>Being built, not in use yet</h3>
-    <p>AI-drafted posts for the creator's Facebook Page, suggested replies to comments on it, and a weekly report on how posts did. Each post and reply will need the creator's approval. The Privacy Policy below will be updated before vidgen starts reading comments.</p>
+    <p>AI-drafted posts for the creator's Facebook Page, suggested replies to comments on it, and a weekly report on how posts did. Each post and reply will need the creator's approval. The Privacy Policy below will be updated before VIDGEN starts reading comments.</p>
   </section>
 
   <section id="terms">
     <h2>Terms of Service</h2>
     <p class="meta">Last updated 23 December 2026</p>
     <h3>Who may use it</h3>
-    <p>vidgen is used only by its creator, on their own computer, to make and publish videos on their own accounts. It is not offered to anyone else.</p>
+    <p>VIDGEN is used only by its creator, on their own computer, to make and publish videos on their own accounts. It is not offered to anyone else.</p>
     <h3>Content</h3>
-    <p>The creator is responsible for what is published with vidgen: having the right to use the material, crediting sources, and following the law and each platform's rules, including the rules on labelling AI-made content. For AI video clips sent to YouTube, vidgen turns on YouTube's altered or synthetic content label by default.</p>
+    <p>The creator is responsible for what is published with VIDGEN: having the right to use the material, crediting sources, and following the law and each platform's rules, including the rules on labelling AI-made content. For AI video clips sent to YouTube, VIDGEN turns on YouTube's altered or synthetic content label by default.</p>
     <p>Videos may include the creator's own channel opening, credits, and an ending that asks viewers to like, follow or subscribe.</p>
     <h3>Platforms</h3>
     <p>Posting uses each platform's official API, on accounts the creator has signed in to.</p>
     <h3>No warranty</h3>
-    <p>vidgen is provided as it is, for personal use, without any warranty.</p>
+    <p>VIDGEN is provided as it is, for personal use, without any warranty.</p>
   </section>
 
   <section id="privacy">
     <h2>Privacy Policy</h2>
     <p class="meta">Last updated 23 December 2026</p>
-    <h3>What vidgen keeps</h3>
+    <h3>What VIDGEN keeps</h3>
     <ul>
       <li>The sign-in tokens YouTube, TikTok and Facebook issue, with the account's or Page's name and ID, so it can post and show where a video goes.</li>
       <li>The creator's projects: source material, scripts, clips, photos, voice recordings, videos, and the links to what was published. These can include names, voices or pictures of people who appear in the material.</li>
       <li>Settings, such as the linked Telegram chat and a list of Facebook groups the creator shares to.</li>
     </ul>
-    <p>vidgen does not track viewers, and has no database of users.</p>
+    <p>VIDGEN does not track viewers, and has no database of users.</p>
     <h3>Where it is kept</h3>
-    <p>On the creator's own computer. Projects may also be backed up to the creator's own private cloud storage on Amazon S3. vidgen has no public server.</p>
+    <p>On the creator's own computer. Projects may also be backed up to the creator's own private cloud storage on Amazon S3. VIDGEN has no public server.</p>
     <h3>What is sent, and to whom</h3>
     <ul>
       <li><strong>YouTube, TikTok and Facebook:</strong> the videos, pictures and text the creator chooses to publish.</li>
@@ -118,14 +106,14 @@ footer a{margin-right:16px}
       <li><strong>AI video and 3D model services:</strong> prompts, and photos or pictures the creator picks.</li>
       <li><strong>Telegram:</strong> progress messages, previews and drafts, sent to the creator's own chat.</li>
     </ul>
-    <p>Each of these services handles what it receives under its own privacy policy. vidgen does not sell data or use it for advertising.</p>
+    <p>Each of these services handles what it receives under its own privacy policy. VIDGEN does not sell data or use it for advertising.</p>
     <h3>Removing data</h3>
-    <p>Removing an account on vidgen's Accounts page deletes the sign-in token saved for it. Access can also be removed at any time in the platform's own settings for connected apps.</p>
+    <p>Removing an account on VIDGEN's Accounts page deletes the sign-in token saved for it. Access can also be removed at any time in the platform's own settings for connected apps.</p>
     <h3 id="facebook-data">Removing Facebook access and data</h3>
     <ol>
-      <li>On vidgen's Accounts page, remove the Facebook Page. This deletes the sign-in token vidgen saved for it.</li>
-      <li>On Facebook, open Settings, find Business integrations (or Apps and websites), choose vidgen and remove it. This ends its access.</li>
-      <li>To delete a video or post that vidgen published, delete it on the Facebook Page itself.</li>
+      <li>On VIDGEN's Accounts page, remove the Facebook Page. This deletes the sign-in token VIDGEN saved for it.</li>
+      <li>On Facebook, open Settings, find Business integrations (or Apps and websites), choose VIDGEN and remove it. This ends its access.</li>
+      <li>To delete a video or post that VIDGEN published, delete it on the Facebook Page itself.</li>
     </ol>
     <p>To ask for any other data to be deleted, use the contact below.</p>
     <h3>Contact</h3>
@@ -135,7 +123,7 @@ footer a{margin-right:16px}
 
 <footer class="band">
   <a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a>
-  <p>vidgen, a personal video tool. Not affiliated with TikTok, YouTube or Facebook.</p>
+  <p>VIDGEN, a personal video tool. Not affiliated with TikTok, YouTube or Facebook.</p>
 </footer>
 </body>
 </html>
